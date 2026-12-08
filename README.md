@@ -63,12 +63,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Claude Code skills built alongside the same app:
 
-[**bug-echo**](https://github.com/Terryc21/bug-echo) — find the same bug elsewhere after a fix ·
-[**bug-prospector**](https://github.com/Terryc21/bug-prospector) — hunt for bugs before a release ·
-[**workflow-audit**](https://github.com/Terryc21/workflow-audit) — trace SwiftUI behaviour ·
-[**radar-suite**](https://github.com/Terryc21/radar-suite) — six skills tracing user paths ·
-[**unforget**](https://github.com/Terryc21/unforget) — one file for everything you deferred ·
-[**tutorial-creator**](https://github.com/Terryc21/tutorial-creator) — lessons from your own code
+[**bug-echo**](https://github.com/Terryc21/bug-echo): find the same bug elsewhere after a fix ·
+[**bug-prospector**](https://github.com/Terryc21/bug-prospector): hunt for bugs before a release ·
+[**workflow-audit**](https://github.com/Terryc21/workflow-audit): trace SwiftUI behaviour ·
+[**time-bomb**](https://github.com/Terryc21/time-bomb): Swift code that crashes on aged data ·
+[**ui-enhancer**](https://github.com/Terryc21/ui-enhancer): screen-by-screen SwiftUI review ·
+[**unforget**](https://github.com/Terryc21/unforget): one file for everything you deferred ·
+[**tutorial-creator**](https://github.com/Terryc21/tutorial-creator): lessons from your own code
 
 ---
 
