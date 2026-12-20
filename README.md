@@ -73,6 +73,6 @@ Claude Code skills built alongside the same app:
 
 ---
 
-**Terry Nyberg**, [Coffee & Code LLC](https://stuffolio.app/).
+**Terry Nyberg**, [Dark Roast Coding LLC](https://darkroastcoding.com/).
 
 Apache 2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
